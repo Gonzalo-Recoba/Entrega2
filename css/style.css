@@ -36,7 +36,7 @@
 
 .descripcion-destino {
   font-size: 1rem;
-  text-align: justify;
+  text-align: center;
   font-weight: 300;
   line-height: 1.2rem;
   font-style: normal;
@@ -60,7 +60,7 @@
 
 .desc_hotel, .ubi_hotel {
   font-size: 1rem;
-  text-align: justify;
+  text-align: center;
   font-weight: 300;
   line-height: 1.2rem;
   font-style: normal; }
@@ -81,9 +81,9 @@
 
 .descripcion-alojamiento {
   font-size: 1rem;
-  text-align: justify;
+  text-align: center;
   font-weight: 300;
-  line-height: 1.2rem;
+  line-height: 1.3rem;
   font-style: normal; }
 
 /*☺ _commons.scss*/
@@ -192,8 +192,11 @@ main {
       width: 75%;
       align-self: flex-end; }
       .servicio {
-        width: 30px;
+        width: 20px;
         margin-right: 10px; }
+    #container-alojamientos{
+      min-height: 100vh;
+    }
   main section article .imgDestino:hover {
     border-radius: 10px;
     box-shadow: 0 4px 8px 0 #3cadd9, 0 6px 20px 0 #3cadd9;
